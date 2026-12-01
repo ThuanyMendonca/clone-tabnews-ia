@@ -1,0 +1,17 @@
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+ul {
+  margin: 0;
+  padding: 1rem;
+  list-style: none;
+  font-size: clamp(2rem, 8vw, 5rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
