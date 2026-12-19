@@ -13,6 +13,12 @@ Execute os comandos na raiz do projeto.
 - `npm run format` formata os arquivos com o Prettier.
 - `npm run format:check` verifica a formatação sem alterar os arquivos.
 
+## Antes de cada commit
+
+Use Node.js 22.22.1 ou superior. Ao instalar as dependências com `npm ci`, o script `prepare` ativa o Husky. Para reativar o hook, execute `npm run prepare`.
+
+O hook `pre-commit` executa `npx lint-staged` nos arquivos preparados com `git add`. O ESLint verifica JavaScript e TypeScript. O Prettier verifica a formatação dos arquivos compatíveis. Se houver erros, corrija os arquivos e prepare as alterações novamente antes de repetir o commit.
+
 ## Orientações para o agente
 
 - Responda em português brasileiro.
