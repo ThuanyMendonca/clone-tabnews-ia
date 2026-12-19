@@ -1,0 +1,5 @@
+.agents/
+.aws/
+.codex/
+package-lock.json
+skills-lock.json

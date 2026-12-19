@@ -35,9 +35,9 @@ export default function Home() {
       <Confetes />
       <h1>Em construção</h1>
       <p>
-        Estamos neste exato momento reconstruindo o TabNews, um lugar na internet
-        para quem trabalha com tecnologia e precisa consumir conteúdos com valor
-        concreto.
+        Estamos neste exato momento reconstruindo o TabNews, um lugar na
+        internet para quem trabalha com tecnologia e precisa consumir conteúdos
+        com valor concreto.
       </p>
       <p className="total">
         <Suspense fallback="Carregando total de conteúdos…">
